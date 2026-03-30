@@ -1,0 +1,66 @@
+Timestamp,Which age group do you belong to?,2. Have you heard about insurance claims before?  ,"3. In an accident, what type of damage is most common?  ",4. What is a typical claim amount in such cases?  ,5. How soon should a claim ideally be reported?  ,6. Do you think people sometimes exaggerate damages while claiming insurance?  ,7. How common do you think fraudulent claims are?,"8. Scenario Question
+A person reports vehicle damage of ₹30,000, but actual repair cost is around ₹10,000.What do you think?"
+3/26/2026 20:06:55,25-35,Yes,Vehicle damage,Below ₹5000,Within 1 day,Yes,Sometimes,Slightly Doubtful
+3/26/2026 20:10:42,25-35,No,Property damage,₹20000–₹50000,After a week,No,Sometimes,Highly Doubtful
+3/26/2026 20:16:56,Below 25,Yes,Property damage,₹20000–₹50000,Within 1 day,No,Sometimes,Highly Doubtful
+3/26/2026 20:17:26,35-50,No,Personal Injury,₹5000–₹20000,Within 3 days,Not sure,Sometimes,Slightly Doubtful
+3/26/2026 20:17:48,Above 50,Yes,Personal Injury,₹5000–₹20000,After a week,Yes,Rare,Completely Valid
+3/26/2026 20:20:13,25-35,No,Personal Injury,₹5000–₹20000,Within 3 days,No,Very common,Slightly Doubtful
+3/26/2026 20:20:51,35-50,Yes,Personal Injury,Below ₹5000,Within 1 day,No,Rare,Completely Valid
+3/26/2026 20:21:18,25-35,Yes,Vehicle damage,₹5000–₹20000,Within 3 days,No,Rare,Slightly Doubtful
+3/26/2026 20:21:37,Below 25,No,Personal Injury,Below ₹5000,After a week,Yes,Sometimes,Completely Valid
+3/26/2026 20:33:37,Below 25,No,Property damage,Below ₹5000,Immediately,Yes,Sometimes,Highly Doubtful
+3/26/2026 21:01:45,Below 25,Yes,Vehicle damage,₹5000–₹20000,After a week,Not sure,Rare,Slightly Doubtful
+3/26/2026 21:09:58,Below 25,Yes,Personal Injury,₹5000–₹20000,Within 1 day,Not sure,Sometimes,Slightly Doubtful
+3/26/2026 21:15:35,Below 25,No,Personal Injury,Above ₹50000,Immediately,Not sure,Rare,Slightly Doubtful
+3/26/2026 21:17:25,Below 25,Yes,Personal Injury,₹5000–₹20000,Immediately,Yes,Very common,Highly Doubtful
+3/26/2026 21:19:19,Below 25,No,Vehicle damage,₹20000–₹50000,Immediately,Not sure,Rare,Slightly Doubtful
+3/26/2026 21:19:46,Below 25,Yes,Personal Injury,₹20000–₹50000,Within 3 days,Yes,Very common,Highly Doubtful
+3/26/2026 21:20:52,Below 25,Yes,Vehicle damage,₹5000–₹20000,Within 3 days,No,Sometimes,Slightly Doubtful
+3/26/2026 21:21:28,Below 25,Yes,Vehicle damage,₹20000–₹50000,After a week,Not sure,Sometimes,Highly Doubtful
+3/26/2026 21:21:46,Below 25,Yes,Property damage,Above ₹50000,Within 3 days,Not sure,Rare,Highly Doubtful
+3/26/2026 21:24:15,Below 25,Yes,Personal Injury,Above ₹50000,Within 3 days,Not sure,Rare,Highly Doubtful
+3/26/2026 21:25:17,Below 25,No,Personal Injury,₹20000–₹50000,After a week,No,Sometimes,Slightly Doubtful
+3/26/2026 21:25:26,Below 25,Yes,Personal Injury,Below ₹5000,Immediately,Not sure,Very common,Completely Valid
+3/26/2026 21:26:17,Below 25,No,Personal Injury,Below ₹5000,Immediately,Not sure,Rare,Slightly Doubtful
+3/26/2026 21:27:48,Below 25,No,Vehicle damage,Below ₹5000,Immediately,Yes,Sometimes,Highly Doubtful
+3/26/2026 21:28:14,25-35,No,Vehicle damage,₹5000–₹20000,Immediately,Yes,Very common,Completely Valid
+3/26/2026 21:31:13,25-35,Yes,Vehicle damage,Above ₹50000,Immediately,Yes,Rare,Completely Valid
+3/26/2026 21:35:12,Below 25,Yes,Personal Injury,Above ₹50000,Immediately,Yes,Sometimes,Highly Doubtful
+3/26/2026 21:35:43,Below 25,No,Personal Injury,₹5000–₹20000,Immediately,Yes,Very common,Completely Valid
+3/26/2026 21:36:59,Below 25,Yes,Personal Injury,₹5000–₹20000,Immediately,Not sure,Sometimes,Slightly Doubtful
+3/26/2026 21:37:04,Below 25,Yes,Vehicle damage,₹5000–₹20000,Within 3 days,Not sure,Rare,Highly Doubtful
+3/26/2026 21:39:34,25-35,Yes,Vehicle damage,₹20000–₹50000,Within 3 days,Not sure,Sometimes,Highly Doubtful
+3/26/2026 21:43:08,25-35,No,Vehicle damage,₹5000–₹20000,Within 1 day,Yes,Very common,Highly Doubtful
+3/26/2026 21:45:12,Below 25,Yes,Vehicle damage,Above ₹50000,Immediately,Not sure,Rare,Completely Valid
+3/26/2026 21:46:27,Below 25,Yes,Personal Injury,Below ₹5000,Within 1 day,Not sure,Rare,Slightly Doubtful
+3/26/2026 21:46:57,Below 25,No,Vehicle damage,Below ₹5000,After a week,Not sure,Sometimes,Slightly Doubtful
+3/26/2026 21:47:45,Below 25,No,Personal Injury,₹5000–₹20000,Within 1 day,No,Sometimes,Completely Valid
+3/26/2026 21:48:01,Below 25,No,Vehicle damage,₹5000–₹20000,Within 3 days,No,Sometimes,Slightly Doubtful
+3/26/2026 21:48:59,Below 25,No,Property damage,Below ₹5000,Within 1 day,Not sure,Sometimes,Slightly Doubtful
+3/26/2026 21:57:19,Below 25,No,Personal Injury,₹20000–₹50000,After a week,No,Sometimes,Slightly Doubtful
+3/26/2026 22:02:26,Below 25,Yes,Vehicle damage,₹5000–₹20000,Immediately,Yes,Sometimes,Highly Doubtful
+3/26/2026 22:03:00,Below 25,Yes,Vehicle damage,₹5000–₹20000,Within 3 days,Yes,Very common,Slightly Doubtful
+3/26/2026 22:08:59,Below 25,Yes,Personal Injury,Above ₹50000,Immediately,Not sure,Very common,Highly Doubtful
+3/26/2026 22:11:45,Below 25,No,Vehicle damage,Below ₹5000,Within 1 day,No,Sometimes,Completely Valid
+3/26/2026 22:12:46,Below 25,Yes,Personal Injury,₹5000–₹20000,Within 3 days,Not sure,Sometimes,Slightly Doubtful
+3/26/2026 22:15:01,Below 25,No,Personal Injury,Below ₹5000,Within 1 day,Yes,Sometimes,Slightly Doubtful
+3/26/2026 22:15:52,Below 25,Yes,Vehicle damage,Below ₹5000,Within 1 day,No,Rare,Slightly Doubtful
+3/26/2026 22:17:11,Below 25,Yes,Vehicle damage,Below ₹5000,Immediately,Yes,Sometimes,Highly Doubtful
+3/26/2026 22:17:33,Below 25,No,Personal Injury,Below ₹5000,Within 1 day,No,Rare,Completely Valid
+3/26/2026 22:22:01,Below 25,Yes,Vehicle damage,Below ₹5000,After a week,Not sure,Rare,Slightly Doubtful
+3/26/2026 22:46:00,Below 25,No,Property damage,Below ₹5000,After a week,Yes,Sometimes,Slightly Doubtful
+3/26/2026 23:40:13,Below 25,Yes,Vehicle damage,₹5000–₹20000,Within 3 days,Not sure,Sometimes,Slightly Doubtful
+3/27/2026 0:04:16,Below 25,Yes,Vehicle damage,₹5000–₹20000,Immediately,Not sure,Very common,Slightly Doubtful
+3/27/2026 0:33:32,25-35,Yes,Vehicle damage,₹20000–₹50000,Immediately,No,Sometimes,Slightly Doubtful
+3/27/2026 0:49:12,Below 25,Yes,Personal Injury,₹20000–₹50000,Immediately,Yes,Very common,Completely Valid
+3/27/2026 4:20:27,Below 25,No,Personal Injury,₹20000–₹50000,After a week,No,Sometimes,Slightly Doubtful
+3/27/2026 6:18:19,Below 25,Yes,Vehicle damage,Below ₹5000,Within 1 day,Yes,Very common,Slightly Doubtful
+3/27/2026 6:18:45,Below 25,Yes,Vehicle damage,Below ₹5000,Within 1 day,Yes,Sometimes,Slightly Doubtful
+3/27/2026 6:31:41,Below 25,No,Vehicle damage,₹20000–₹50000,Within 3 days,Not sure,Rare,Highly Doubtful
+3/27/2026 6:42:30,Below 25,No,Vehicle damage,Below ₹5000,Within 1 day,No,Sometimes,Slightly Doubtful
+3/27/2026 6:52:09,Below 25,Yes,Personal Injury,₹20000–₹50000,Immediately,Not sure,Rare,Completely Valid
+3/27/2026 6:58:07,Below 25,Yes,Vehicle damage,Below ₹5000,Within 1 day,Yes,Sometimes,Completely Valid
+3/27/2026 8:20:02,Below 25,Yes,Personal Injury,Above ₹50000,Immediately,Yes,Sometimes,Slightly Doubtful
+3/27/2026 9:13:57,Below 25,Yes,Personal Injury,Above ₹50000,Within 1 day,Not sure,Sometimes,Highly Doubtful
+3/27/2026 10:15:19,Below 25,Yes,Vehicle damage,Below ₹5000,Within 3 days,Yes,Sometimes,Highly Doubtful

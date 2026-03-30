@@ -1,0 +1,3 @@
+age_group,claim_amount,report_time,insurance_awareness_No,insurance_awareness_Yes,damage_type_Personal Injury,damage_type_Property damage,damage_type_Vehicle damage,exaggeration_No,exaggeration_Not sure,exaggeration_Yes,fraud_common_Rare,fraud_common_Sometimes,fraud_common_Very common,Prediction,Fraud_Probability (%)
+0,0,0,False,True,0,False,True,True,0,False,True,0,False,0,14.0
+0,0,0,True,False,0,True,False,False,0,True,False,0,True,0,30.0
